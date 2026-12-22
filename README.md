@@ -6,7 +6,7 @@
 
 <p align="center">
   👀 Interested in Power BI, Python, Data Analysis and BI<br>
-  🌱 Currently learning SQL, Big Data, Tableau and Power Automate<br>
+  🌱 Currently learning SQL, Big Data and Python<br>
   💼 Open to collaborate on data and automation projects<br>
 </p>
 
